@@ -1,0 +1,170 @@
+/* ============================
+   Basic Reset
+   ============================ */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  color: #333;
+  line-height: 1.6;
+}
+
+/* ============================
+   Header (uses Flexbox)
+   ============================ */
+.header {
+  display: flex;                 /* Flexbox places logo and nav side by side */
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 40px;
+  background-color: #2e7d32;
+  color: white;
+}
+
+.logo {
+  font-size: 1.5rem;
+  font-weight: bold;
+}
+
+.nav-links {
+  display: flex;          /* Flexbox lays out nav items in a row */
+  list-style: none;
+  gap: 30px;
+}
+
+.nav-links a {
+  color: white;
+  text-decoration: none;
+  font-weight: 500;
+  transition: color 0.2s ease;
+}
+
+.nav-links a:hover {
+  color: #c8e6c9;
+}
+
+/* ============================
+   Hero Section
+   ============================ */
+.hero {
+  text-align: center;
+  padding: 80px 20px;
+  background-color: #f1f8f4;
+}
+
+.hero h1 {
+  font-size: 2.5rem;
+  margin-bottom: 16px;
+  color: #1b5e20;
+}
+
+.hero p {
+  font-size: 1.1rem;
+  max-width: 600px;
+  margin: 0 auto 24px auto;
+  color: #555;
+}
+
+.cta-btn {
+  padding: 12px 28px;
+  font-size: 1rem;
+  background-color: #2e7d32;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+}
+
+.cta-btn:hover {
+  background-color: #1b5e20;
+}
+
+/* ============================
+   Features Section (uses Grid)
+   ============================ */
+.features {
+  display: grid;                         /* Grid arranges cards in columns */
+  grid-template-columns: repeat(3, 1fr); /* 3 equal columns */
+  gap: 24px;
+  padding: 60px 40px;
+}
+
+.feature-card {
+  background-color: #fff;
+  border: 1px solid #e0e0e0;
+  border-radius: 8px;
+  padding: 24px;
+  text-align: center;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+}
+
+.feature-card h3 {
+  margin-bottom: 10px;
+  color: #2e7d32;
+}
+
+/* ============================
+   Footer
+   ============================ */
+.footer {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+  padding: 30px 20px;
+  background-color: #2e7d32;
+  color: white;
+  text-align: center;
+}
+
+.social-links {
+  display: flex;
+  gap: 20px;
+}
+
+.social-links a {
+  color: white;
+  text-decoration: none;
+}
+
+.social-links a:hover {
+  text-decoration: underline;
+}
+
+/* ============================
+   Media Queries (Responsiveness)
+   ============================ */
+
+/* Tablets and smaller laptops */
+@media (max-width: 768px) {
+  .features {
+    grid-template-columns: repeat(2, 1fr); /* 2 columns instead of 3 */
+  }
+}
+
+/* Mobile phones */
+@media (max-width: 480px) {
+  .header {
+    flex-direction: column;   /* Stack logo and nav vertically */
+    gap: 12px;
+  }
+
+  .nav-links {
+    flex-direction: column;   /* Nav links collapse into a vertical list */
+    text-align: center;
+    gap: 12px;
+  }
+
+  .hero h1 {
+    font-size: 1.8rem;
+  }
+
+  .features {
+    grid-template-columns: 1fr; /* 1 column on small screens */
+  }
+}
