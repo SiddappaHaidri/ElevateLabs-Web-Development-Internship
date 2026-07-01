@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>TaskFlow | Modern To-Do List</title>
+  <meta name="description" content="A modern, responsive To-Do List web application built with HTML, CSS, and Vanilla JavaScript." />
+
+  <!-- Google Font -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <!-- Stylesheet -->
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Animated background blobs -->
+  <div class="bg-decoration">
+    <div class="blob blob-1"></div>
+    <div class="blob blob-2"></div>
+    <div class="blob blob-3"></div>
+  </div>
+
+  <main class="app-container">
+
+    <!-- ===== Header Section ===== -->
+    <header class="app-header">
+      <div class="header-top">
+        <h1 class="app-title">
+          <span class="title-icon">✓</span>
+          TaskFlow
+        </h1>
+        <div class="datetime-box">
+          <p id="currentDate" class="current-date">Loading date...</p>
+          <p id="currentTime" class="current-time">--:--:--</p>
+        </div>
+      </div>
+      <p class="app-subtitle">Organize your day, one task at a time.</p>
+    </header>
+
+    <!-- ===== Glass Card ===== -->
+    <section class="glass-card">
+
+      <!-- Input Row -->
+      <div class="input-row">
+        <input
+          type="text"
+          id="taskInput"
+          class="task-input"
+          placeholder="What do you need to do?"
+          maxlength="100"
+          autocomplete="off"
+        />
+        <button id="addBtn" class="btn btn-add" aria-label="Add task">
+          <span class="btn-icon">+</span> Add
+        </button>
+      </div>
+
+      <!-- Stats Row -->
+      <div class="stats-row">
+        <div class="stat-card stat-total">
+          <span id="totalCount" class="stat-number">0</span>
+          <span class="stat-label">Total</span>
+        </div>
+        <div class="stat-card stat-pending">
+          <span id="pendingCount" class="stat-number">0</span>
+          <span class="stat-label">Pending</span>
+        </div>
+        <div class="stat-card stat-completed">
+          <span id="completedCount" class="stat-number">0</span>
+          <span class="stat-label">Completed</span>
+        </div>
+      </div>
+
+      <!-- Filter Tabs -->
+      <div class="filter-tabs" id="filterTabs">
+        <button class="filter-btn active" data-filter="all">All</button>
+        <button class="filter-btn" data-filter="pending">Pending</button>
+        <button class="filter-btn" data-filter="completed">Completed</button>
+      </div>
+
+      <!-- Task List -->
+      <ul id="taskList" class="task-list">
+        <!-- Tasks will be dynamically injected here by JavaScript -->
+      </ul>
+
+      <!-- Empty State -->
+      <div id="emptyState" class="empty-state">
+        <div class="empty-icon">📝</div>
+        <p class="empty-text">No tasks yet</p>
+        <p class="empty-subtext">Add a task above to get started!</p>
+      </div>
+
+      <!-- Footer Actions -->
+      <div class="card-footer">
+        <p id="footerHint" class="footer-hint">Press <kbd>Enter</kbd> to add a task quickly</p>
+        <button id="clearAllBtn" class="btn btn-clear">Clear All</button>
+      </div>
+
+    </section>
+
+    <footer class="page-footer">
+      <p>Built with HTML, CSS &amp; Vanilla JavaScript</p>
+    </footer>
+
+  </main>
+
+  <!-- ===== Toast Notification Container ===== -->
+  <div id="toastContainer" class="toast-container"></div>
+
+  <!-- ===== Delete Confirmation Modal ===== -->
+  <div id="confirmModal" class="modal-overlay">
+    <div class="modal-box">
+      <h3 class="modal-title">Clear all tasks?</h3>
+      <p class="modal-text">This action cannot be undone. All your tasks will be permanently deleted.</p>
+      <div class="modal-actions">
+        <button id="cancelClearBtn" class="btn btn-secondary">Cancel</button>
+        <button id="confirmClearBtn" class="btn btn-danger">Yes, Clear All</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- JavaScript -->
+  <script src="script.js"></script>
+</body>
+</html>
