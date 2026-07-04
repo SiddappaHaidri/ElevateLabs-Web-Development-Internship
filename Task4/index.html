@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<!-- Viewport meta tag: tells the browser to render at device width, not a fixed desktop width -->
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ember &amp; Rye Coffee Roasters</title>
+<meta name="description" content="Small-batch coffee, roasted in-house every week.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;1,9..144,500&family=Work+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- ================= HEADER / NAV ================= -->
+<header class="site-header">
+  <div class="container header-inner">
+    <a href="#top" class="logo">Ember <span>&amp;</span> Rye</a>
+
+    <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+
+    <nav class="site-nav" id="siteNav">
+      <a href="#roast">Our Roast</a>
+      <a href="#beans">Coffees</a>
+      <a href="#about">About</a>
+      <a href="#visit">Visit</a>
+      <a href="#contact" class="nav-cta">Order Online</a>
+    </nav>
+  </div>
+</header>
+
+<!-- ================= HERO ================= -->
+<section class="hero" id="top">
+  <div class="container hero-inner">
+    <p class="eyebrow">Small-batch · Roasted weekly · Since 2014</p>
+    <h1>Coffee roasted<br><em>one week</em> before it reaches you.</h1>
+    <p class="hero-copy">We roast in small batches out of a converted rail depot, so every bag you buy was still green a few days ago. No warehouses. No stockpiles. Just a roast date you can trust.</p>
+    <div class="hero-actions">
+      <a href="#beans" class="btn btn-primary">Shop This Week's Roast</a>
+      <a href="#roast" class="btn btn-ghost">See How We Roast</a>
+    </div>
+  </div>
+</section>
+
+<!-- ================= ROAST PROCESS ================= -->
+<section class="process" id="roast">
+  <div class="container">
+    <h2>From green to cup, in four stages</h2>
+    <p class="section-intro">Every batch follows the same path through our depot. It's a short trip, and we taste at every stop.</p>
+
+    <div class="process-grid">
+      <div class="process-step">
+        <span class="step-index">01</span>
+        <h3>Green Intake</h3>
+        <p>Raw, unroasted beans arrive from our three growing partners and are cupped for quality before anything else happens.</p>
+      </div>
+      <div class="process-step">
+        <span class="step-index">02</span>
+        <h3>The Roast</h3>
+        <p>Small 12kg batches go into the drum, tracked by temperature curve rather than the clock, so every origin gets its own profile.</p>
+      </div>
+      <div class="process-step">
+        <span class="step-index">03</span>
+        <h3>Rest &amp; Degas</h3>
+        <p>Beans rest for 24–72 hours to release CO₂, which is what keeps your pour-over from flooding or your espresso from choking.</p>
+      </div>
+      <div class="process-step">
+        <span class="step-index">04</span>
+        <h3>Bag &amp; Ship</h3>
+        <p>Sealed with a one-way valve the same day, and out the door within a week of roasting — never longer.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= COFFEE CARDS ================= -->
+<section class="beans" id="beans">
+  <div class="container">
+    <h2>This week's lineup</h2>
+    <p class="section-intro">Three roasts, rotating with the season. When one sells out, it's gone until next harvest.</p>
+
+    <div class="card-grid">
+      <article class="bean-card">
+        <div class="bean-media" style="background-image:url('images/coffee-light.jpg')"></div>
+        <div class="bean-body">
+          <span class="tag tag-light">Light Roast</span>
+          <h3>Kayanza, Burundi</h3>
+          <p>Bright and floral, with notes of red currant and brown sugar. Best as a pour-over.</p>
+          <div class="bean-footer">
+            <span class="price">$19 / 12oz</span>
+            <a href="#contact" class="btn btn-small">Add to Order</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="bean-card">
+        <div class="bean-media" style="background-image:url('images/coffee-medium.jpg')"></div>
+        <div class="bean-body">
+          <span class="tag tag-medium">Medium Roast</span>
+          <h3>Huila, Colombia</h3>
+          <p>Balanced and round, with caramel, orange peel, and a soft cocoa finish. Our house standard.</p>
+          <div class="bean-footer">
+            <span class="price">$18 / 12oz</span>
+            <a href="#contact" class="btn btn-small">Add to Order</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="bean-card">
+        <div class="bean-media" style="background-image:url('images/coffee-dark.jpg')"></div>
+        <div class="bean-body">
+          <span class="tag tag-dark">Dark Roast</span>
+          <h3>Mandheling, Sumatra</h3>
+          <p>Deep and low-acid, with cedar, dark chocolate, and a syrupy body. Built for espresso.</p>
+          <div class="bean-footer">
+            <span class="price">$18 / 12oz</span>
+            <a href="#contact" class="btn btn-small">Add to Order</a>
+          </div>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ================= ABOUT (split layout) ================= -->
+<section class="about" id="about">
+  <div class="container about-inner">
+    <div class="about-media" style="background-image:url('images/roastery.jpg')"></div>
+    <div class="about-copy">
+      <p class="eyebrow">The Depot</p>
+      <h2>A rail depot, a drum roaster, and not much else.</h2>
+      <p>Ember &amp; Rye started in a single bay of a 1920s freight depot with one second-hand roaster and a folding table. Twelve years later, the drum is bigger, but the table's still folding.</p>
+      <p>We buy from three growing partners we visit every year, roast everything ourselves, and never hold more green coffee than we can roast in a season. It means shorter runs and the occasional sold-out bag — and a roast date you can actually believe.</p>
+      <a href="#visit" class="btn btn-ghost">Plan a Visit</a>
+    </div>
+  </div>
+</section>
+
+<!-- ================= TESTIMONIAL ================= -->
+<section class="testimonial" id="visit">
+  <div class="container">
+    <blockquote>
+      "It's the only bag of coffee in my kitchen with a roast date I trust more than the expiration date on my milk."
+    </blockquote>
+    <p class="testimonial-author">— Dana M., subscriber since 2019</p>
+  </div>
+</section>
+
+<!-- ================= CONTACT / NEWSLETTER FORM ================= -->
+<section class="contact" id="contact">
+  <div class="container contact-inner">
+    <div class="contact-copy">
+      <h2>Get next week's roast first</h2>
+      <p>One email, every Sunday: what's roasting, what's sold out, and what's left. No spam, no filler.</p>
+    </div>
+
+    <form class="contact-form" action="#" method="post">
+      <div class="form-row">
+        <label for="name">Name</label>
+        <input type="text" id="name" name="name" placeholder="Your name" required>
+      </div>
+      <div class="form-row">
+        <label for="email">Email</label>
+        <input type="email" id="email" name="email" placeholder="you@example.com" required>
+      </div>
+      <div class="form-row">
+        <label for="message">Anything you're after? (optional)</label>
+        <textarea id="message" name="message" rows="3" placeholder="A specific origin, roast level, or question"></textarea>
+      </div>
+      <button type="submit" class="btn btn-primary btn-full">Subscribe to the Roast List</button>
+    </form>
+  </div>
+</section>
+
+<!-- ================= FOOTER ================= -->
+<footer class="site-footer">
+  <div class="container footer-inner">
+    <div class="footer-col">
+      <a href="#top" class="logo logo-footer">Ember <span>&amp;</span> Rye</a>
+      <p>Small-batch coffee, roasted weekly, out of an old rail depot.</p>
+    </div>
+    <div class="footer-col">
+      <h4>Explore</h4>
+      <a href="#roast">Our Roast</a>
+      <a href="#beans">Coffees</a>
+      <a href="#about">About</a>
+    </div>
+    <div class="footer-col">
+      <h4>Visit</h4>
+      <p>412 Depot Street<br>Millbrook, NY 12545</p>
+      <p>Thu–Sun, 8am–3pm</p>
+    </div>
+    <div class="footer-col">
+      <h4>Follow</h4>
+      <a href="#">Instagram</a>
+      <a href="#">Newsletter Archive</a>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <p>&copy; 2026 Ember &amp; Rye Coffee Roasters. All rights reserved.</p>
+  </div>
+</footer>
+
+<script>
+  // Minimal JS: toggle mobile navigation menu only
+  const navToggle = document.getElementById('navToggle');
+  const siteNav = document.getElementById('siteNav');
+
+  navToggle.addEventListener('click', () => {
+    const isOpen = siteNav.classList.toggle('is-open');
+    navToggle.classList.toggle('is-active', isOpen);
+    navToggle.setAttribute('aria-expanded', isOpen);
+  });
+
+  // Close mobile menu when a nav link is tapped
+  siteNav.querySelectorAll('a').forEach((link) => {
+    link.addEventListener('click', () => {
+      siteNav.classList.remove('is-open');
+      navToggle.classList.remove('is-active');
+      navToggle.setAttribute('aria-expanded', 'false');
+    });
+  });
+</script>
+
+</body>
+</html>
